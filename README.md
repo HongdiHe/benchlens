@@ -1,3 +1,9 @@
+<h1 align="center">BenchLens</h1>
+
+<p align="center">
+  <em>Production-grade LLM document evaluation pipeline — batch PDF · API key pooling · MD5 checkpointing · Gradio UI</em>
+</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Gradio-Web_UI-F97316?style=for-the-badge" />
@@ -5,11 +11,8 @@
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" />
 </p>
 
-<h1 align="center">BenchLens</h1>
-
 <p align="center">
-  <b>Production-Grade LLM Document Evaluation Pipeline</b><br/>
-  <i>Batch PDF processing · API key pooling · MD5 checkpointing · Concurrent evaluation · Gradio UI</i>
+  <img src="docs/images/banner.svg" alt="BenchLens Banner" width="920" />
 </p>
 
 <p align="center">
